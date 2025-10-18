@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Combinator Selectors Example</title>
+  <style>
+    /* Descendant Selector (space) */
+    div p {
+      color: green;
+      font-size: 16px;
+       }
+    
+    /* Child Selector (>) */
+      div > ul {
+      background-color: #f0f0f0;
+      padding: 10px;
+     }
+
+   /*Adjacent Sibling Selector (+) */
+      h2 + p {
+         color: blue;
+         font-style: italic;
+         }
+
+    /* General Sibling Selector (~) */
+      h3 ~ p {
+         color: red;
+         text-decoration: underline;
+        }
+
+ </style>
+ </head>
+ <body>
+          <h1>Combinator Selectors Demo</h1>
+          <div>
+               <p>This is a descendant of div (styled using descendant Selector).</p>
+               <section>
+                  <p>This is nested deeper inside div(still a descendant)></p>
+               </section>
+           <ul>
+             <li>chid of div-styled with childmselector</li>
+             <li>Anthor list item</li>
+           </ul>
+           </div>
+    <h2>Heading 2</h2>
+    <p>This paragraph is an adjacent to h2(styled using + selector).</p>
+    <p>This paragraph is NOT adjacent to h2.</p>
+  
+    <h3>Heading 3</h3>
+    <p>This is a general sibling of h3(styled using ~ selector).</p>
+    <p>Another general sibling of h3.</p>
+ </body>
+</html>
+    

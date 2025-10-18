@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html large="en">
+<head>
+     <meta charset="UTF-8">
+     <title>Thumbnail Image Gallery</title>
+     <style>
+          body {
+             font-family: Arial, sans-serif;
+             text-align: center;
+             }
+    .gallery {
+         display: flex;
+         flex-wrap: wrap;
+         justify-content: center;
+         gap: 15px;
+         margin-top: 20px;
+         }
+     .gallery a img {
+         width : 100px;
+         height: 100px;
+         object-fit: cover;
+         border: 2px soild #ccc;
+         border-radius: 8px;
+         transition: transform 0.3s;
+      }
+      .gallery a img:hover{
+           transform: scale(1.1)
+           border-color:#666;
+   </style>
+</head>
+<body>
+         <h1>My Image Gallery</h1>
+         <p>Clike on a thumbail to view the Full-sized image</p>
+   
+      <div class ="gallery">
+           <a href="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg">
+             <img src="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg" alt="Image 1" height ="50" width="50">
+           </a>
+             <a href="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg">
+             <img src="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg" alt="Image 1" height ="50" width="50">
+           </a>
+             <a href="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg">
+             <img src="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg" alt="Image 1" height ="50" width="50">
+           </a>
+             <a href="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg">
+             <img src="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg" alt="Image 1" height ="50" width="50">
+           </a>
+             <a href="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg">
+             <img src="C:\Users\noor hameeda\Downloads\NoorHameeda.jpg" alt="Image 1" height ="50" width="50">
+           </a>          
+         </div>
+</body>
+</html>
+!--if target="_blank" , the linked document will open in a new tab or(on older browers) a new window-->

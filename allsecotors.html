@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Five CSS Selectors</title>
+  <style>
+    /* Universal Selector */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Type Selector */
+    div {
+      padding: 20px;
+      background-color: #f0f0f0;
+    }
+
+    /* Class Selector */
+    .highlight {
+      background-color: yellow;
+      font-weight: bold;
+    }
+
+    /* ID Selector */
+    #main-title {
+      color: darkblue;
+      font-size: 24px;
+    }
+
+    /* Group Selector */
+    h1, p {
+      font-family: Arial, sans-serif;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <h1 id="main-title">This is the Main Title</h1>
+    <p>This is a paragraph using the group selector.</p>
+    <p class="highlight">This paragraph uses a class selector.</p>
+  </div>
+
+</body>
+</html>
